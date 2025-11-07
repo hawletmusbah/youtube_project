@@ -1,0 +1,141 @@
+.div_grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 10px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 24px;
+    padding-top: 80px;
+    margin-left: 96px;
+    margin-top: 10px;
+    background-color: rgb(240, 234, 234);
+    box-shadow: 1px;
+    width: 100%;
+    border-color: gray;
+  
+  }
+  @media (max-width:750px)
+  {
+    .div_grid{
+      grid-template-columns: 1fr 1fr ;
+    }
+  }
+  
+  
+  @media (min-width:1000px)
+  {
+    .div_grid{
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+
+  }
+  .new_grid{
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    column-gap: 15px;
+
+   }
+  .the_two{
+    display: flex;
+    flex-direction: row;
+
+  }
+  .sidebar{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin-top: 50px;
+    width:67px;
+    height: 900px;
+    padding-right: 0px;
+    margin-right: 0px;
+    position: fixed;
+    z-index: 100;
+  }
+  .sidebar_link{
+    height: 70px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .sidebar_link img{
+    width: 24px;
+  }
+  .sidebar_link div{
+    font-family: roboto,arial;
+    font-size: 10px;
+    font-weight: 500;
+  }
+  .sidebar_link:hover{
+    background-color: rgb(211, 208, 208);
+
+  }
+
+  p{
+    margin-top: 0px;
+    margin-bottom: px;
+  }
+  .description,
+  .topic{
+    margin-bottom: 8px;
+    
+  }
+  
+  
+  .description{
+    margin-top: 20px;
+    margin-bottom: 3px;
+    color: gray;
+  }
+  .chanal_image{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    object-fit: cover;
+    
+  }
+  .image{
+    width: 100%;
+  }
+.time{
+    background-color: black;
+    color: white;
+    bottom: 10px;
+    right: 5px;
+    position: absolute;
+    padding-left: 4px;
+    padding-bottom: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    font-family: roboto,arial;
+    font-size: 12px;
+    font-family: 500;
+    border-radius: 5px;
+    
+
+  }
+  .pic{
+    margin-bottom: 20px;
+    position: relative;
+  }
+  
+  .topic{
+    font-size: 17px;
+    font-weight: 600;
+   
+  }
+  .text{
+    margin-left: 10px;
+    margin-bottom: 20px;
+  }
+  .button{
+    color:gray;
+    
+    
+    
+  }
+  
+  
